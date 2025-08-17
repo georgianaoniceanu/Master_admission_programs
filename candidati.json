@@ -1,0 +1,86 @@
+[
+   {
+      "nume": "Ion Calerca",
+      "optiuni": []
+   },
+   {
+      "nume": "Maribela",
+      "optiuni": [
+         {
+            "codProgram": "9",
+            "punctaj": "0.47939305137387644"
+         },
+         {
+            "codProgram": "6",
+            "punctaj": "2.7707849007413667"
+         },
+         {
+            "codProgram": "10",
+            "punctaj": "0.9132461105841794"
+         }
+      ]
+   },
+   {
+      "nume": "Ana Popescu",
+      "optiuni": [
+         {
+            "codProgram": "7",
+            "punctaj": "3.8164309078079564"
+         },
+         {
+            "codProgram": "3",
+            "punctaj": "4.636535758091533"
+         }
+      ]
+   },
+   {
+      "nume": "Oniceanu Georgiana",
+      "optiuni": [
+         {
+            "codProgram": "10",
+            "punctaj": "9.193277828687169"
+         },
+         {
+            "codProgram": "7",
+            "punctaj": "4.397998265908088"
+         },
+         {
+            "codProgram": "2",
+            "punctaj": "3.8656687435934867"
+         }
+      ]
+   },
+   {
+      "nume": "Mara Varga",
+      "optiuni": [
+         {
+            "codProgram": "7",
+            "punctaj": "5.943499108896841"
+         },
+         {
+            "codProgram": "1",
+            "punctaj": "2.506613258416336"
+         },
+         {
+            "codProgram": "8",
+            "punctaj": "1.7221793768785243"
+         },
+         {
+            "codProgram": "4",
+            "punctaj": "2.74172600377804"
+         },
+         {
+            "codProgram": "6",
+            "punctaj": "5.710403484148672"
+         },
+         {
+            "codProgram": "6",
+            "punctaj": "0.9066450227066791"
+         },
+         {
+            "codProgram": "6",
+            "punctaj": "0.3141823882658079"
+         }
+      ]
+   }
+]
